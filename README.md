@@ -27,3 +27,7 @@ python -X utf8 skills/ygo-material-scout/scripts/triage.py batch.json
 ```
 
 脚本只做离线分流，不抓取网页，也不替代图文核对和人工判断。仓库不含登录信息、原图和本地审查记录。
+
+## 开源许可
+
+本项目的原创代码与文档采用 [MIT 许可证](LICENSE)。外部链接指向的第三方内容不在此授权范围内。
