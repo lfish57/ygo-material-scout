@@ -1,0 +1,4 @@
+interface:
+  display_name: "游戏王弱智吧选材"
+  short_description: "从贴吧、B站和抖音寻找有原话、有反差、能核实的游戏王言论素材"
+  default_prompt: "用 $ygo-material-scout 按吧主历来选稿风格搜索游戏王言论，附上原图、出处、直接回复和反例。"
